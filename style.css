@@ -111,7 +111,12 @@ img[src=""]{display:none}
 .card h3{font-size:clamp(24px,3vw,34px)}
 .prob{font-size:14px;color:var(--muted)}
 .case{font-weight:700;text-decoration:none;margin-top:auto;padding-top:6px;border-bottom:3px solid transparent}
-.case:hover{border-bottom-color:var(--ink)}
+.case:hover,.card:hover .case{border-bottom-color:var(--ink)}
+/* whole card opens the case study: the link's hit area stretches over the card */
+.case::after{content:"";position:absolute;inset:0;z-index:1}
+.num{pointer-events:none}
+.card:has(.case:focus-visible){outline:3px solid var(--ink);outline-offset:6px}
+.case:focus-visible{outline:none}
 
 /* ABOUT */
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
