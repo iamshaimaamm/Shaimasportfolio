@@ -38,6 +38,12 @@ p{margin:0}
 .pill{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;background:var(--pink);color:var(--ink);
   border:var(--b);border-radius:999px;padding:6px 16px;text-decoration:none;white-space:nowrap;align-self:center}
 
+.cv-btn{align-self:flex-end;margin-bottom:-3px;display:flex;align-items:center;gap:8px;font-family:var(--display);font-weight:700;font-size:13px;
+  text-transform:uppercase;letter-spacing:.06em;text-decoration:none;white-space:nowrap;color:var(--ink);background:var(--pink);
+  padding:8px 24px 7px;border:var(--b);border-radius:20px 20px 0 0;transition:padding .15s}
+.cv-btn:hover{padding-top:13px}
+.cv-btn svg{width:15px;height:15px;flex:none}
+
 /* FOLDER SECTIONS */
 main{padding-top:calc(var(--nav-h) + env(safe-area-inset-top,0px))}
 .folder{position:relative;border-bottom:var(--b);padding:72px var(--gutter) 88px;scroll-margin-top:var(--nav-h);background:var(--bg,var(--cream))}
@@ -199,6 +205,10 @@ footer{background:var(--ink);color:var(--cream);padding:36px var(--gutter) 28px}
   .tabs li{flex:1;margin-left:-6px;min-width:0}
   .tabs a{padding:8px 3px 6px;font-size:10.5px;letter-spacing:0;text-align:center;border-radius:12px 12px 0 0}
   .tabs li.on a{padding-top:14px}
+  .tabs li{flex:1 1 auto}
+  .cv-btn{padding:8px 9px 6px;gap:4px;font-size:10.5px;letter-spacing:0;border-radius:12px 12px 0 0}
+  .cv-btn svg{width:13px;height:13px}
+  .cv-long{display:none}
   .hero-grid,.about,.exp,.work,.principles{grid-template-columns:minmax(0,1fr)}
   .hero{padding-block:44px 64px}
   .folder{padding-block:52px 64px}
@@ -211,6 +221,10 @@ footer{background:var(--ink);color:var(--cream);padding:36px var(--gutter) 28px}
   .cgrid{grid-template-columns:minmax(0,1fr)}
   .ccard{min-height:0}
   .foot{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:380px){
+  .tabs a{font-size:9.5px;padding-inline:2px}
+  .cv-btn{padding-inline:6px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
