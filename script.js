@@ -17,6 +17,15 @@
     });
     hero.addEventListener('pointerleave',function(){art.style.setProperty('--mx',0);art.style.setProperty('--my',0)});
   }
+  // project cards: a tap or click anywhere on the card opens its case study
+  [].forEach.call(document.querySelectorAll('.card'),function(card){
+    var link=card.querySelector('.case');
+    if(!link)return;
+    card.addEventListener('click',function(e){
+      if(e.target.closest('a'))return;
+      window.open(link.href,'_blank','noopener');
+    });
+  });
   var c=document.getElementById('copyBtn'),em=document.getElementById('email');
   c.addEventListener('click',function(){
     function done(){c.textContent='Copied';setTimeout(function(){c.textContent='Copy'},1600)}
