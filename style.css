@@ -151,6 +151,8 @@ img[src=""]{display:none}
 .notebook{background-color:var(--white);border:var(--b);box-shadow:var(--sh-lg);padding:30px;transform:rotate(1deg);transition:transform .2s;
   background-image:linear-gradient(rgba(26,26,26,.1) 1px,transparent 1px),linear-gradient(90deg,rgba(26,26,26,.1) 1px,transparent 1px);background-size:26px 26px}
 .notebook h3{font-size:22px;margin-bottom:18px}
+.nb-sub{font-family:var(--display);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.08em;margin:24px 0 12px;padding-top:18px;border-top:2px dashed var(--ink)}
+.nb-sub.nb-first{margin-top:0;padding-top:0;border-top:0}
 .skills{list-style:none;margin:0;padding:0;columns:2;column-gap:24px}
 .skills li{font-weight:500;line-height:26px;break-inside:avoid}
 .skills li::before{content:"✦ "}
